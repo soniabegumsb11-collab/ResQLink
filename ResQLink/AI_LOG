@@ -1,0 +1,198 @@
+AI_LOG.md
+
+Project: ResQLink  
+Project Title: A Smart Community Disaster Response and Resource Coordination System
+
+1. AI Tools Used
+
+ChatGPT
+Purpose: PHP development assistance, MySQL queries, JavaScript guidance, debugging, code explanations, UI improvement suggestions and testing support.
+
+Claude.ai
+Purpose: PHP development assistance, UI design and styling, frontend improvements, debugging, code explanations and development support.
+
+Both AI tools were used as development assistants during different parts of the project. AI-generated suggestions and code were reviewed, adapted and integrated according to the project requirements.
+
+
+2. AI-Assisted Features
+
+2.1 User Authentication
+
+AI Tools Used: ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me implement a PHP and MySQL user authentication system for my ResQLink project. It should include registration, login, logout, password hashing using password_hash() and password_verify(), session management and role-based access for Admin, Requester and Volunteer."
+
+AI Output:
+
+AI provided PHP implementation guidance for registration and login validation, password hashing and verification, session handling, logout functionality and role-based redirection after login. It also suggested ways to restrict access to pages according to user roles.
+
+My Review and Modifications:
+
+I reviewed the suggested code, integrated it into the existing authentication structure and tested login and access permissions using different user roles.
+
+2.2 Relief Request Management
+
+AI Tools Used: ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me implement relief request management in my PHP and MySQL ResQLink project. Requesters should be able to create, edit and delete their own requests. Admin should be able to review requests and approve or reject them. Include validation and maintain role-based permissions."
+
+AI Output:
+
+AI provided PHP and SQL implementation guidance for relief request CRUD operations, input validation, request status management and permission checks. It also suggested handling request updates and status changes through the existing database structure.
+
+My Review and Modifications:
+
+I reviewed and integrated the suggested functionality into the project, checked the request workflows and tested request creation, editing, deletion and status management.
+
+2.3 Resource Management
+
+AI Tools Used: ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me develop a resource management module for ResQLink using PHP, MySQL and Bootstrap. Admin should be able to add, view, edit and delete resources and manage available quantities. Include validation for resource information and quantity updates."
+
+AI Output:
+
+AI provided code and implementation guidance for resource CRUD operations, database queries, validation and resource quantity management. It also suggested handling resource updates and displaying resource information in the admin interface.
+
+My Review and Modifications:
+
+I reviewed and integrated the suggested code into the resource management module and tested adding, editing, deleting and updating resource quantities.
+
+2.4 Assignment and Delivery Management
+
+AI Tools Used: ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me implement a volunteer assignment and delivery management system for ResQLink. Admin should be able to assign approved relief requests, volunteers and available resources. Volunteers should be able to view their assignments and update delivery status. Ensure resource quantity management and appropriate validation."
+
+AI Output:
+
+AI provided implementation guidance for assignment management, database operations, assignment status updates, resource allocation, delivery management and related validation. It also suggested maintaining assignment information and displaying assigned tasks to volunteers.
+
+My Review and Modifications:
+
+I reviewed the suggested implementation, integrated it into the existing project and tested the assignment and delivery workflows, including assignment records and delivery status updates.
+
+2.5 Notifications and Activity Logs
+
+**AI Tools Used:** ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me implement notifications and activity logs for my PHP-based ResQLink disaster response system. Notifications should inform users about relevant request and assignment activities. Admin should be able to review activity logs. Include notification status management."
+
+AI Output:
+
+AI provided PHP and database implementation guidance for notification creation, notification display, marking notifications as read and activity logging. It also suggested connecting notifications with relevant project actions.
+
+My Review and Modifications:
+
+I reviewed and integrated the suggested functionality and tested notification updates, notification counts and activity log records.
+
+2.6 Dashboard and Reports
+
+AI Tools Used: ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me develop role-based dashboards for the ResQLink project using PHP, MySQL, Bootstrap and Chart.js. Admin, Volunteer and Requester should have different dashboard statistics and relevant information according to their roles. Help with statistics, chart visualization and CSV report export."
+
+AI Output:
+
+AI provided guidance for dashboard statistics, database queries, role-specific dashboard content, Chart.js visualization and CSV report export. It also provided suggestions for dashboard layout, cards, tables and UI styling.
+
+My Review and Modifications:
+
+I reviewed, integrated and tested the dashboard and report-related implementations. Dashboard information and navigation were adapted according to the roles and existing project requirements.
+
+2.7 Password Management
+
+**AI Tools Used:** ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me implement a secure password-changing feature in my PHP and MySQL project. Users should be able to change their password by verifying their current password and validating the new password. Use secure password hashing."
+
+AI Output:
+
+AI provided implementation guidance for current password verification, new password validation, password hashing and database password updates.
+
+My Review and Modifications:
+
+I reviewed, integrated and tested the password-changing implementation with the existing authentication system.
+
+2.8 Error Handling
+
+AI Tools Used: ChatGPT and Claude.ai
+
+Prompt Used (Representative):
+
+"Help me improve error handling in my PHP project. Identify ways to handle errors safely, display user-friendly messages and avoid exposing technical database or system error details. Help me improve the custom 404 error page."
+
+AI Output:
+
+AI provided error handling suggestions, debugging guidance, safer error message handling and improvements for the custom 404 error page.
+
+My Review and Modifications:
+
+I reviewed and integrated the suggested changes and checked the error handling and custom 404 page.
+
+
+3. My Personal Contributions
+
+3.1 Profile Management
+
+I independently implemented the profile management functionality.
+
+3.2 Database Connection
+
+I independently implemented the database connection configuration for the project.
+
+3.3 Project Setup
+
+- Configured the project using XAMPP.
+- Created and managed the MySQL database using phpMyAdmin.
+- Imported and managed the database structure.
+- Ran and tested the application locally.
+
+3.4 Testing
+
+- Tested login using different user roles.
+- Tested relief request creation, editing and deletion.
+- Tested resource management and stock updates.
+- Tested volunteer assignments and delivery status.
+- Checked notifications, activity logs and CSV reports.
+
+3.5 GitHub Management
+
+- Initialized and managed the local Git repository.
+- Committed project files.
+- Uploaded project files to GitHub.
+- Added the database schema export.
+
+
+4. Dashboard Development Note
+
+The dashboards and their UI implementations were developed with AI assistance from ChatGPT and Claude.ai.
+
+Claude.ai was used for assistance with the Volunteer Dashboard UI styling and theme. ChatGPT and Claude.ai were also used for development guidance, UI suggestions and other dashboard-related implementations.
+
+I reviewed and integrated the AI-assisted implementations according to the project requirements.
+
+5. Testing Environment
+
+- Local Server: XAMPP
+- Backend: PHP
+- Database: MySQL
+- Database Tool: phpMyAdmin
+- Browser: Google Chrome
+- Version Control: Git and GitHub
+
+
